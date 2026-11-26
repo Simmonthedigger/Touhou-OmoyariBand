@@ -684,7 +684,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6438602378793481328, guid: 0ff6794c35429594287ef1f40503c662, type: 3}
       propertyPath: bulletSpeed
-      value: 12
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 6438602378793481328, guid: 0ff6794c35429594287ef1f40503c662, type: 3}
       propertyPath: bulletPoolTag
@@ -1445,7 +1445,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -136853635934326044, guid: 24e21058a654cfe4ea9fb8e7e1846192, type: 3}
+  m_Sprite: {fileID: -2103866240293343215, guid: 9ff42531a08505b44a0caae3453e9733, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1465,7 +1465,7 @@ Transform:
   m_GameObject: {fileID: 1981743796}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.05, y: 10.6, z: 0}
+  m_LocalPosition: {x: -0.05, y: 0.05, z: 0}
   m_LocalScale: {x: 7.214179, y: 8.066165, z: 0.28977773}
   m_ConstrainProportionsScale: 0
   m_Children: []
