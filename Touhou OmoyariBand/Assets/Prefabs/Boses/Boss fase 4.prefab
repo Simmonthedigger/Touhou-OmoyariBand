@@ -68,6 +68,7 @@ GameObject:
   - component: {fileID: 8391888908607584713}
   - component: {fileID: 2904906887739740588}
   - component: {fileID: 3939039425843930705}
+  - component: {fileID: -3486307270675968981}
   m_Layer: 0
   m_Name: Boss fase 4
   m_TagString: Boss
@@ -396,6 +397,29 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.026276218}
   m_Radius: 4.830949
+--- !u!114 &-3486307270675968981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 495583388919590399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d6952faecc8c1f4e934e1e1a304b2fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveDirectionShade
+  mode: 0
+  maxDarkness: 1
+  darkenTrailingSide: 0
+  gradientStart: 0.25
+  gradientPower: 1
+  sortingOrderOffset: 1
+  fullShadeSpeed: 4
+  deadZoneSpeed: 0.3
+  darkenSpeed: 8
+  recoverSpeed: 5
+  ignoreJumpDistance: 3
 --- !u!1 &704798736785660253
 GameObject:
   m_ObjectHideFlags: 0

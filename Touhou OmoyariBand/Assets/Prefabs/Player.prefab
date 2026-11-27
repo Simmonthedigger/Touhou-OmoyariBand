@@ -49,6 +49,7 @@ GameObject:
   - component: {fileID: 3754391794200861851}
   - component: {fileID: 8874215279339643943}
   - component: {fileID: 1091498065599978958}
+  - component: {fileID: 1033023077182308382}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -66,7 +67,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.23, y: -3.87, z: 0}
-  m_LocalScale: {x: 0.33178312, y: 0.3425407, z: 1.6618845}
+  m_LocalScale: {x: 0.27728155, y: 0.28627202, z: 1.388889}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3972233695080574200}
@@ -433,6 +434,29 @@ MonoBehaviour:
   readyColor: {r: 0.25, g: 0.8, b: 1, a: 1}
   notReadyColor: {r: 0.35, g: 0.45, b: 0.6, a: 1}
   activeColor: {r: 1, g: 0.85, b: 0.3, a: 1}
+--- !u!114 &1033023077182308382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7091872892069137007}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d6952faecc8c1f4e934e1e1a304b2fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoveDirectionShade
+  mode: 0
+  maxDarkness: 1
+  darkenTrailingSide: 0
+  gradientStart: 0.335
+  gradientPower: 0.66
+  sortingOrderOffset: 336
+  fullShadeSpeed: 1
+  deadZoneSpeed: 0.3
+  darkenSpeed: 8
+  recoverSpeed: 5
+  ignoreJumpDistance: 3
 --- !u!1 &7831241351588475717
 GameObject:
   m_ObjectHideFlags: 0
