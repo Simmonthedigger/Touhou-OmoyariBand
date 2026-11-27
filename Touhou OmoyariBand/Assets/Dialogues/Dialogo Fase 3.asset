@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db474e8e112c10847814ea2e331724ac, type: 3}
+  m_Name: Dialogo Fase 3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultVoiceSound: {fileID: 0}
+  lines:
+  - speaker: Ada Smith
+    text: "Ent\xE3o voc\xEA chegou at\xE9 aqui"
+    portrait: {fileID: 6818328592846250848, guid: a8f171df11619484196e8c564b3a24d4, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Ada Smith
+    text: "N\xE3o espere que eu me segure"
+    portrait: {fileID: 6818328592846250848, guid: a8f171df11619484196e8c564b3a24d4, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Ada Smith
+    text: Passei a vida inteira sendo moldada por expectativas alheias
+    portrait: {fileID: 6818328592846250848, guid: a8f171df11619484196e8c564b3a24d4, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Ada Smith
+    text: e neste palco eu finalmente toco do meu jeito
+    portrait: {fileID: 6818328592846250848, guid: a8f171df11619484196e8c564b3a24d4, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0

@@ -147,7 +147,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 355189cb9abfc6b458f6f57588bf60b9, type: 3}
+  m_Resource: {fileID: 8300000, guid: 6a95f38edb4042b4aa86a3db1a683bae, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -1284,7 +1284,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -1212558388652024168, guid: f556504a1ef0753408dc85b569876fe5, type: 3}
+  m_Sprite: {fileID: -2103866240293343215, guid: 9ff42531a08505b44a0caae3453e9733, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1420,23 +1420,23 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1972756394230146269, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.26846543
+      value: 0.2998759
       objectReference: {fileID: 0}
     - target: {fileID: 1972756394230146269, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.27540514
+      value: 0.30762753
       objectReference: {fileID: 0}
     - target: {fileID: 1972756394230146269, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.11489575
+      value: 0.12833856
       objectReference: {fileID: 0}
     - target: {fileID: 1972756394230146269, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.21
+      value: 0.01
       objectReference: {fileID: 0}
     - target: {fileID: 1972756394230146269, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 7.53
+      value: 7.63
       objectReference: {fileID: 0}
     - target: {fileID: 1972756394230146269, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1469,10 +1469,6 @@ PrefabInstance:
     - target: {fileID: 1972756394230146269, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2753601221195585783, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
-      propertyPath: bulletCount
-      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 4241752172138463450, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
       propertyPath: m_Name
@@ -1510,14 +1506,10 @@ PrefabInstance:
       propertyPath: 'phase3Waypoints.Array.data[2]'
       value: 
       objectReference: {fileID: 1704769974}
-    - target: {fileID: 7845445852192855181, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
-      propertyPath: bulletCount
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8231555952345087525, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
-      propertyPath: bulletSpeed
-      value: 8
-      objectReference: {fileID: 0}
+    - target: {fileID: 6747617135740656054, guid: 9ffc23b68ea64674db99b506609f0fb0, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -4804236065772511027, guid: 2d12422fb8826e54187f8d9c62c271fa, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

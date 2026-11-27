@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db474e8e112c10847814ea2e331724ac, type: 3}
+  m_Name: Dialogo Fase 1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultVoiceSound: {fileID: 0}
+  lines:
+  - speaker: Sara Nortoon
+    text: "Bem-vinda ao meu palco. Poucos t\xEAm a honra de assistir a uma performance
+      como a minha"
+    portrait: {fileID: -4804236065772511027, guid: 2d12422fb8826e54187f8d9c62c271fa, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Sara Nortoon
+    text: "e menos ainda de sobreviver at\xE9 o aplauso final"
+    portrait: {fileID: -4804236065772511027, guid: 2d12422fb8826e54187f8d9c62c271fa, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Sara Nortoon
+    text: "QUE O SHOW COME\xC7E"
+    portrait: {fileID: -4804236065772511027, guid: 2d12422fb8826e54187f8d9c62c271fa, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0

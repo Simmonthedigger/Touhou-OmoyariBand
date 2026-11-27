@@ -14,8 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   defaultVoiceSound: {fileID: 0}
   lines:
-  - speaker: 
-    text: asaaaaaaaaaaa
-    portrait: {fileID: 21300000, guid: c2e464f41b20a81408129e310059d713, type: 3}
+  - speaker: Erika Claptoon
+    text: "Ent\xE3o voc\xEA \xE9 a tal musicista que anda chamando aten\xE7\xE3o
+      no torneio..."
+    portrait: {fileID: 7425565672985645472, guid: db8f2c6b10297e0408f4abaab2de5e44, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Erika Claptoon
+    text: "Deixa eu te avisar: n\xE3o vou pegar leve s\xF3 porque voc\xEA parece
+      inofensiva"
+    portrait: {fileID: 7425565672985645472, guid: db8f2c6b10297e0408f4abaab2de5e44, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Erika Claptoon
+    text: " Meu saxofone j\xE1 calou muita gente mais experiente que voc\xEA"
+    portrait: {fileID: 7425565672985645472, guid: db8f2c6b10297e0408f4abaab2de5e44, type: 3}
     voiceSound: {fileID: 0}
     pitchVariance: 0

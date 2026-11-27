@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db474e8e112c10847814ea2e331724ac, type: 3}
+  m_Name: Dialogo Fase 2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  defaultVoiceSound: {fileID: 0}
+  lines:
+  - speaker: Nora Lina
+    text: "Ah, ent\xE3o voc\xEA \xE9 minha pr\xF3xima advers\xE1ria?"
+    portrait: {fileID: 5338454771049908402, guid: c75e2e2bbfb05c34aa2706a36a41ff50, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Nora Lina
+    text: " Relaxa, t\xE1?"
+    portrait: {fileID: 5338454771049908402, guid: c75e2e2bbfb05c34aa2706a36a41ff50, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Nora Lina
+    text: Leva tudo na boa ; )
+    portrait: {fileID: 5338454771049908402, guid: c75e2e2bbfb05c34aa2706a36a41ff50, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0
+  - speaker: Nora Lina
+    text: "s\xF3 n\xE3o v\xE1 achar que eu vou facilitar"
+    portrait: {fileID: 5338454771049908402, guid: c75e2e2bbfb05c34aa2706a36a41ff50, type: 3}
+    voiceSound: {fileID: 0}
+    pitchVariance: 0

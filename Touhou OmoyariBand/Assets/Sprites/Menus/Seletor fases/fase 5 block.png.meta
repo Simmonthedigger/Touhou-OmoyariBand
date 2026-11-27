@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 532341a80685d204f9c007ae4cfdf0d2
+guid: 36b05df6531501b44802639445c7b80a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8314499683995590169
-    second: Fase Guitarra_0
+      213: 546553561599099239
+    second: fase 5 block_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -178,13 +178,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Fase Guitarra_0
+      name: fase 5 block_0
       rect:
         serializedVersion: 2
-        x: 431
-        y: 362
-        width: 3364
-        height: 2525
+        x: 374
+        y: 361
+        width: 3722
+        height: 2711
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,8 +193,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 91e97a51969036370800000000000000
-      internalID: 8314499683995590169
+      spriteID: 761c6d9819fb59700800000000000000
+      internalID: 546553561599099239
       vertices: []
       indices: 
       edges: []
@@ -213,7 +213,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Fase Guitarra_0: 8314499683995590169
+      fase 5 block_0: 546553561599099239
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

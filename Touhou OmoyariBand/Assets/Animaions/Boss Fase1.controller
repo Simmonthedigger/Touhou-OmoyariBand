@@ -82,7 +82,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossPatternState
   phaseIndex: 1
   patternIndex: 12
-  stateDuration: 1
+  stateDuration: 3
 --- !u!1101 &-4518028979800052601
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -304,7 +304,7 @@ AnimatorStateMachine:
     m_Position: {x: 600, y: 200, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 3913808913596526729}
-    m_Position: {x: 330, y: 380, z: 0}
+    m_Position: {x: 330, y: 390, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -1602299890380230886}
     m_Position: {x: 570, y: 290, z: 0}
@@ -405,7 +405,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossPatternState
   phaseIndex: 1
   patternIndex: 12
-  stateDuration: 1
+  stateDuration: 3
 --- !u!1102 &691196402037883699
 AnimatorState:
   serializedVersion: 6
@@ -476,7 +476,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossPatternState
   phaseIndex: 2
   patternIndex: 1
-  stateDuration: 12
+  stateDuration: 4
 --- !u!1101 &1360213303113456137
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -647,7 +647,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossPatternState
   phaseIndex: 1
   patternIndex: 12
-  stateDuration: 1
+  stateDuration: 3
 --- !u!1102 &3913808913596526729
 AnimatorState:
   serializedVersion: 6
@@ -771,7 +771,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossPatternState
   phaseIndex: 1
   patternIndex: 12
-  stateDuration: 1
+  stateDuration: 3
 --- !u!1101 &7785999293116577700
 AnimatorStateTransition:
   m_ObjectHideFlags: 1

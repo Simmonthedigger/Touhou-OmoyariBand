@@ -15,10 +15,10 @@ MonoBehaviour:
   stages:
   - sceneName: Gameplay
     displayName: teste1
-    unlocksAbilityId: Focus
+    unlocksAbilityId: Dash
   - sceneName: Gameplay 1
     displayName: teste2
-    unlocksAbilityId: Dash
+    unlocksAbilityId: Focus
   - sceneName: Gameplay 2
     displayName: Teste3
     unlocksAbilityId: Invulnerabilidade

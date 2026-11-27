@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8de784f55d9cd4348a241d3910f732dc, type: 3}
   m_Name: AutoAim
   m_EditorClassIdentifier: Assembly-CSharp::AbilityData
-  displayName: Habilidade
+  displayName: Mira Automatica
   description: 
   icon: {fileID: -6811112008664622632, guid: f898e7ace5eb6ad468158c3946bfb112, type: 3}
   type: 3
