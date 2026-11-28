@@ -257,8 +257,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossPatternState
   phaseIndex: 2
-  patternIndex: 5
-  stateDuration: 2
+  patternIndex: 2
+  stateDuration: 4
 --- !u!1101 &-501568578578480647
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -475,7 +475,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossPatternState
   phaseIndex: 2
-  patternIndex: 5
+  patternIndex: 11
   stateDuration: 4
 --- !u!1101 &1360213303113456137
 AnimatorStateTransition:
