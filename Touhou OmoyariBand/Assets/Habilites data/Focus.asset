@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AbilityData
   displayName: Foco
   description: 
-  icon: {fileID: 4593992201896182468, guid: 79f956fbf42d24741887832c17c0ca58, type: 3}
+  icon: {fileID: -4762500427600645091, guid: 45cac14f36c741341a0df4bc2a73c561, type: 3}
   type: 0
   manaCost: 30
   manaCostPerSecond: 20
@@ -26,3 +26,4 @@ MonoBehaviour:
   focusSpeedMultiplier: 0.6
   fireRateMultiplier: 0.5
   holdSpeedMultiplier: 1
+  autoAimFireRateMultiplier: 1.4

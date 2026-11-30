@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AbilityData
   displayName: Dash
   description: 
-  icon: {fileID: -7370090255025422385, guid: 44a26ac61c2cd7a419ffab99291120ba, type: 3}
+  icon: {fileID: 7513533780328151539, guid: 828aa3826ac4fe9498934b7719296d4e, type: 3}
   type: 1
   manaCost: 30
   manaCostPerSecond: 20
@@ -26,3 +26,4 @@ MonoBehaviour:
   focusSpeedMultiplier: 0.6
   fireRateMultiplier: 0.5
   holdSpeedMultiplier: 1
+  autoAimFireRateMultiplier: 1.4

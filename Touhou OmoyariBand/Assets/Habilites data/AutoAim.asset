@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AbilityData
   displayName: Mira Automatica
   description: 
-  icon: {fileID: -6811112008664622632, guid: f898e7ace5eb6ad468158c3946bfb112, type: 3}
+  icon: {fileID: 4937680884418738297, guid: f5340dc175cb2c64baf440edf7616658, type: 3}
   type: 3
   manaCost: 30
   manaCostPerSecond: 20

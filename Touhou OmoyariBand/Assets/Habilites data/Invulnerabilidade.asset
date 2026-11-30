@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AbilityData
   displayName: Invulnerabilidade
   description: 
-  icon: {fileID: 8314499683995590169, guid: 532341a80685d204f9c007ae4cfdf0d2, type: 3}
+  icon: {fileID: 7411407365048665770, guid: 90c8e4e7050605740aa90e58422edeea, type: 3}
   type: 2
   manaCost: 30
-  manaCostPerSecond: 25
+  manaCostPerSecond: 60
   minManaToStart: 15
   dashDistance: 3
   dashDuration: 0.18

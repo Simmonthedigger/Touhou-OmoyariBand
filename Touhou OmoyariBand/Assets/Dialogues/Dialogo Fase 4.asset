@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   defaultVoiceSound: {fileID: 0}
   lines:
-  - speaker: Tormenta Escalas
-    text: "A energia do teu torneio ecoou at\xE9 as nuvens"
-    portrait: {fileID: -7370090255025422385, guid: 44a26ac61c2cd7a419ffab99291120ba, type: 3}
+  - speaker: ????
+    text: DONDE ESTA MIKU!!!!!!?
+    portrait: {fileID: 21300000, guid: c2e464f41b20a81408129e310059d713, type: 3}
     voiceSound: {fileID: 0}
     pitchVariance: 0
