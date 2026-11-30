@@ -318,18 +318,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 995028167977769983, guid: 7c1aaa3859023724fb0a35e67f2eb339, type: 3}
-      propertyPath: m_Radius
-      value: 0.8187441
-      objectReference: {fileID: 0}
-    - target: {fileID: 995028167977769983, guid: 7c1aaa3859023724fb0a35e67f2eb339, type: 3}
-      propertyPath: m_Offset.x
-      value: -0.32046363
-      objectReference: {fileID: 0}
-    - target: {fileID: 995028167977769983, guid: 7c1aaa3859023724fb0a35e67f2eb339, type: 3}
-      propertyPath: m_Offset.y
-      value: 1.2551593
-      objectReference: {fileID: 0}
     - target: {fileID: 4092114050168689211, guid: 7c1aaa3859023724fb0a35e67f2eb339, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.01
@@ -373,6 +361,10 @@ PrefabInstance:
     - target: {fileID: 7091872892069137007, guid: 7c1aaa3859023724fb0a35e67f2eb339, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 7831241351588475717, guid: 7c1aaa3859023724fb0a35e67f2eb339, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
